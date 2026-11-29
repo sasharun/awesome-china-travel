@@ -63,6 +63,7 @@ Policies evolve frequently — always verify with your local Chinese embassy, ai
 - [China Highlights](https://www.chinahighlights.com/) - Detailed destination, train, and cultural planning guides.
 - [WikiTravel China](https://wikitravel.org/en/China) - Community-maintained travel guide.
 - [Lonely Planet China](https://www.lonelyplanet.com/china) - Classic editorial travel guide.
+- [China First Day](https://chinafirstday.com/en) - Free interactive first-day arrival checklist and practical guides for first-time visitors to China, covering Alipay/WeChat Pay setup, eSIM/connectivity, airport-to-hotel transport, foreign-passport hotel check-in, and 12306 train booking (no sign-up required).
 
 ---
 
