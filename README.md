@@ -197,6 +197,7 @@ Travel eSIMs and international carrier roaming route data outside mainland China
 - [Airalo](https://www.airalo.com/) — Popular travel eSIM marketplace (China and Asia regional plans).
 - [Holafly](https://esim.holafly.com/) — Unlimited-data travel eSIMs for China.
 - [Trip.com eSIM](https://www.trip.com/) — Affordable Hong Kong / Mainland China roaming data eSIMs in an English UI.
+- [youres.im](https://youres.im/) — Chinese-language directory of data and number eSIMs, including plans useful for travel in and out of China; filterable by use, exit region, and number origin.
 - **Home carrier roaming** — Enable an international day pass as a backup before flying in case eSIM activation fails at the airport.
 
 ### VPN Services (Install & Test Before Landing)
