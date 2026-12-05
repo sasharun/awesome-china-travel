@@ -119,6 +119,7 @@ Foreign visitors no longer need a Chinese bank account: link your Visa, Masterca
 - [WeChat Pay for Foreigners](https://pay.weixin.qq.com/index.php/public/wechatpay_en) - Official WeChat Pay foreign-card guide.
 - [China Footnotes: Paying in China](https://chinafootnotes.com/before-you-go/payments) - Thorough, date-checked breakdown of Alipay & WeChat Pay foreign-card fees, spending limits, and practical fallback tips.
 - [TravelChinaGuide Essential Tips](https://www.travelchinaguide.com/essential/) - Practical overview of money, ATMs, SIMs, and everyday logistics.
+- [Chinaway Payment Self-Check](https://chinaway.app/money/test-pay) - Free 16-language pre-trip ¥1 Alipay & WeChat Pay self-check (registered merchant vs personal QR) with source-linked foreign-card troubleshooting.
 
 ---
 
