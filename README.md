@@ -292,8 +292,8 @@ Many top landmarks (Forbidden City, National Museum, Terracotta Army, Sanxingdui
 - [FutureLearn — Chinese Culture](https://www.futurelearn.com/subjects/history-courses/chinese-culture) - History and culture courses.
 
 ### Cultural Resources
-- [China Culture](http://www.chinaculture.org/) - Cultural heritage and arts portal.
-- [Asia Society — China](https://asiasociety.org/china) - Lectures, essays, and cultural programs.
+- [China Culture](http://en.chinaculture.org/) - Cultural heritage and arts portal.
+- [Asia Society — Center on U.S.–China Relations](https://asiasociety.org/center-us-china-relations) - Talks, essays, and programs on China and U.S.–China relations.
 
 ---
 
