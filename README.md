@@ -6,12 +6,13 @@
 
 ---
 
-## 🛂 Visa, Entry & Departure Tax Refund (Updated Nov 2026)
+## 🛂 Visa, Entry & Departure Tax Refund (Updated Dec 2026)
 
 Policies evolve frequently — always verify with your local Chinese embassy, airline, or the [China National Immigration Administration (NIA)](https://en.nia.gov.cn/) before flying.
 
-- **30-Day Unilateral Visa-Free Entry (50 Countries)** — Ordinary passport holders from 50 countries (most of Europe including the UK, France, Germany, Italy, Spain, Switzerland, Sweden, Russia; plus Australia, New Zealand, Japan, South Korea, Canada, Brazil, Argentina, Chile, Peru, Uruguay, Saudi Arabia, etc.) can enter for up to 30 days for tourism, business, family visits, or transit. **Important:** for 48 countries the current trial runs through **December 31, 2026** (Russia through Dec 31, 2027) — check official notices for 2027 extension updates.
+- **30-Day Unilateral Visa-Free Entry (50 Countries)** — Ordinary passport holders from 50 countries (most of Europe including the UK, France, Germany, Italy, Spain, Switzerland, Sweden, Russia; plus Australia, New Zealand, Japan, South Korea, Canada, Brazil, Argentina, Chile, Peru, Uruguay, Saudi Arabia, etc.) can enter for up to 30 days for tourism, business, family visits, or transit. **Update (Dec 1, 2026):** China extended the policy for 49 of these countries (including Russia) through **December 31, 2028** — see the official notice below.
   - [Shanghai Gov — 50-Country 30-Day Visa-Free List](https://english.shanghai.gov.cn/en-Individuals-ImmigrationandVisas-Visa-freepolicies/20260709/469e8c5656534926a04b31a1084351f0.html)
+  - [NIA — Visa-Free Policy for 49 Countries Extended to Dec 31, 2028 (Chinese)](https://www.nia.gov.cn/n794014/n1050181/n1050484/c1829757/content.html)
   - [Chinese Embassy Visa-Free FAQ (2026)](https://be.china-embassy.gov.cn/eng/lsfw/202605/t20260522_11915713.htm)
 - **240-Hour (10-Day) Visa-Free Transit (57 Countries, 65 Ports)** — Expanded in August 2026 to cover **57 countries** (including the US, UK, Canada, Mexico, Indonesia, Vietnam, and Kyrgyzstan) across **65 open entry ports** with cross-province travel permitted within designated areas, provided you hold a confirmed onward ticket to a third country/region. Hainan also operates a separate 30-day visa-free policy for **61 countries**.
   - [NIA Official 240-Hour Visa-Free Transit Policy](https://en.nia.gov.cn/n147418/n147463/c183412/content.html)
@@ -27,7 +28,7 @@ Policies evolve frequently — always verify with your local Chinese embassy, ai
 
 ## Contents
 
-- [🛂 Visa, Entry & Departure Tax Refund](#-visa-entry--departure-tax-refund-updated-nov-2026)
+- [🛂 Visa, Entry & Departure Tax Refund](#-visa-entry--departure-tax-refund-updated-dec-2026)
 - [📚 Complete Guides](#-complete-guides)
 - [📱 Essential Apps](#-essential-apps)
   - [Super Apps](#super-apps)
