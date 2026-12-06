@@ -59,7 +59,7 @@ Policies evolve frequently — always verify with your local Chinese embassy, ai
 
 ## 📚 Complete Guides
 
-- [China Survival Kit](https://chinasurvivalkit.com) ⭐ - All-in-one guide with interactive tools: essential apps setup, payment guides, emergency cards, and city checklists.
+- [China Survival Kit](https://chinasurvivalkit.com) ⭐ - All-in-one guide with interactive tools: essential apps setup, payment guides, emergency/taxi/allergy cards, currency & size converters, and city checklists.
 - [The China Travel Guide](https://www.travelchinaguide.com/) - Long-running comprehensive China travel and itinerary encyclopedia.
 - [China Highlights](https://www.chinahighlights.com/) - Detailed destination, train, and cultural planning guides.
 - [WikiTravel China](https://wikitravel.org/en/China) - Community-maintained travel guide.
@@ -137,7 +137,6 @@ Foreign visitors no longer need a Chinese bank account: link your Visa, Masterca
 - [Shanghai Metro](https://service.shmetro.com/en/) - Official Shanghai metro English route and fare guide.
 - [Guangzhou Metro](https://www.gzmtr.com/) - Official Guangzhou metro site.
 - [Shenzhen Metro](https://www.szmc.net/) - Official Shenzhen metro site.
-- [MetroMan China](https://www.metroman.cn/en) - English subway route planner across 40+ Chinese cities.
 
 ### Air Travel
 - [CAAC (Civil Aviation Administration)](http://www.caac.gov.cn/en/) - Official aviation authority info.
@@ -324,11 +323,9 @@ Many top landmarks (Forbidden City, National Museum, Terracotta Army, Sanxingdui
 ## 🔧 Tools & Utilities
 
 ### Practical Tools
-- [China Survival Kit](https://chinasurvivalkit.com) - Interactive tools: currency converter, shoe/clothing size converter, taxi cards, and allergy cards.
 - [XE Currency Converter (USD to CNY)](https://www.xe.com/currencyconverter/convert/?Amount=1&From=USD&To=CNY) - Live CNY exchange rates.
 - [Time Zone Converter — China](https://www.timeanddate.com/worldclock/china) - China Standard Time (UTC+8 nationwide, no DST).
 - [China Public Holidays Calendar](https://www.travelchinaguide.com/essential/holidays/) - Check Golden Week (Oct 1–7) and Spring Festival dates before booking trains or hotels.
-- [AQICN China Map](https://aqicn.org/map/china/) - Real-time air quality index.
 
 ### Language & Utility Tools
 - [Pinyin Converter](https://www.chineseconverter.com/en/convert/chinese-to-pinyin) - Convert Chinese characters to Pinyin.
