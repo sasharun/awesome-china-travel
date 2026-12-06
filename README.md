@@ -38,7 +38,7 @@ Policies evolve frequently — always verify with your local Chinese embassy, ai
   - [Navigation](#navigation)
   - [Translation](#translation)
 - [💰 Payment Setup](#-payment-setup)
-- [🚇 Transportation](#-transportation-1)
+- [🚇 Transportation](#-transportation)
 - [🏨 Accommodation](#-accommodation)
 - [🍜 Food & Dining](#-food--dining)
 - [🚨 Emergency Resources](#-emergency-resources)
