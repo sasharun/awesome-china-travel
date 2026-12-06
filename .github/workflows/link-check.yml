@@ -9,13 +9,19 @@ on:
     paths:
       - "README.md"
 
+permissions:
+  contents: read
+  issues: write
+
 jobs:
   linkChecker:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
+      # 京沪穗深地铁官网对境外 IP 断连（GitHub runner 在美国），已于 2026-12 经代理确认可访问，故排除
       - name: Check links with lychee
+        id: lychee
         uses: lycheeverse/lychee-action@v2
         with:
           args: >-
@@ -27,5 +33,15 @@ jobs:
             --exclude "https://api.star-history.com/"
             --exclude "https://img.shields.io/"
             --exclude "https://licensebuttons.net/"
+            --exclude "(bjsubway|shmetro|gzmtr)\.com|szmc\.net"
             README.md
           fail: false
+
+      # 定时任务发现死链时，自动开 / 更新一个 issue，避免报告只躺在 Actions 日志里没人看
+      - name: Open issue with broken links (scheduled runs only)
+        if: steps.lychee.outputs.exit_code != 0 && github.event_name != 'pull_request'
+        uses: peter-evans/create-issue-from-file@v5
+        with:
+          title: "Link Checker Report"
+          content-filepath: ./lychee/out.md
+          labels: report, automated issue
