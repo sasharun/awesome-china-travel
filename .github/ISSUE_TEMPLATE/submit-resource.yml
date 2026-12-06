@@ -1,0 +1,36 @@
+name: 📥 Suggest a resource
+description: Recommend an app, guide, or official page for travelers to China
+title: "[Resource] "
+labels: ["resource-submission"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official URL
+      description: Official site, app-store page, or government source — no UTM or affiliate parameters
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: section
+    attributes:
+      label: Section (e.g. Payment, Transportation, Visa)
+  - type: textarea
+    id: why
+    attributes:
+      label: One-line description — what problem does it solve for a visitor?
+    validations:
+      required: true
+  - type: dropdown
+    id: disclosure
+    attributes:
+      label: Are you affiliated with this product?
+      options: ["No", "Yes"]
+    validations:
+      required: true

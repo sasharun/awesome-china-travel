@@ -1,0 +1,18 @@
+name: 🔗 Report a broken link or outdated policy
+description: A link is dead, redirects somewhere unrelated, or a visa / payment / transport rule has changed
+title: "[Outdated] "
+labels: ["broken-link"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Link or entry
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What's wrong?
+      description: Please include the new official source (NIA, MFA, embassy, operator) if a policy changed
+    validations:
+      required: true
