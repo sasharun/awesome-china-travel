@@ -6,12 +6,13 @@
 
 ---
 
-## 🛂 Visa, Entry & Departure Tax Refund (Updated Nov 2026)
+## 🛂 Visa, Entry & Departure Tax Refund (Updated Dec 2026)
 
 Policies evolve frequently — always verify with your local Chinese embassy, airline, or the [China National Immigration Administration (NIA)](https://en.nia.gov.cn/) before flying.
 
-- **30-Day Unilateral Visa-Free Entry (50 Countries)** — Ordinary passport holders from 50 countries (most of Europe including the UK, France, Germany, Italy, Spain, Switzerland, Sweden, Russia; plus Australia, New Zealand, Japan, South Korea, Canada, Brazil, Argentina, Chile, Peru, Uruguay, Saudi Arabia, etc.) can enter for up to 30 days for tourism, business, family visits, or transit. **Important:** for 48 countries the current trial runs through **December 31, 2026** (Russia through Dec 31, 2027) — check official notices for 2027 extension updates.
+- **30-Day Unilateral Visa-Free Entry (50 Countries)** — Ordinary passport holders from 50 countries (most of Europe including the UK, France, Germany, Italy, Spain, Switzerland, Sweden, Russia; plus Australia, New Zealand, Japan, South Korea, Canada, Brazil, Argentina, Chile, Peru, Uruguay, Saudi Arabia, etc.) can enter for up to 30 days for tourism, business, family visits, or transit. **Update (Dec 1, 2026):** China extended the policy for 49 of these countries (including Russia) through **December 31, 2028** — see the official notice below.
   - [Shanghai Gov — 50-Country 30-Day Visa-Free List](https://english.shanghai.gov.cn/en-Individuals-ImmigrationandVisas-Visa-freepolicies/20260709/469e8c5656534926a04b31a1084351f0.html)
+  - [NIA — Visa-Free Policy for 49 Countries Extended to Dec 31, 2028 (Chinese)](https://www.nia.gov.cn/n794014/n1050181/n1050484/c1829757/content.html)
   - [Chinese Embassy Visa-Free FAQ (2026)](https://be.china-embassy.gov.cn/eng/lsfw/202605/t20260522_11915713.htm)
 - **240-Hour (10-Day) Visa-Free Transit (57 Countries, 65 Ports)** — Expanded in August 2026 to cover **57 countries** (including the US, UK, Canada, Mexico, Indonesia, Vietnam, and Kyrgyzstan) across **65 open entry ports** with cross-province travel permitted within designated areas, provided you hold a confirmed onward ticket to a third country/region. Hainan also operates a separate 30-day visa-free policy for **61 countries**.
   - [NIA Official 240-Hour Visa-Free Transit Policy](https://en.nia.gov.cn/n147418/n147463/c183412/content.html)
@@ -27,7 +28,7 @@ Policies evolve frequently — always verify with your local Chinese embassy, ai
 
 ## Contents
 
-- [🛂 Visa, Entry & Departure Tax Refund](#-visa-entry--departure-tax-refund-updated-nov-2026)
+- [🛂 Visa, Entry & Departure Tax Refund](#-visa-entry--departure-tax-refund-updated-dec-2026)
 - [📚 Complete Guides](#-complete-guides)
 - [📱 Essential Apps](#-essential-apps)
   - [Super Apps](#super-apps)
@@ -38,7 +39,7 @@ Policies evolve frequently — always verify with your local Chinese embassy, ai
   - [Navigation](#navigation)
   - [Translation](#translation)
 - [💰 Payment Setup](#-payment-setup)
-- [🚇 Transportation](#-transportation-1)
+- [🚇 Transportation](#-transportation)
 - [🏨 Accommodation](#-accommodation)
 - [🍜 Food & Dining](#-food--dining)
 - [🚨 Emergency Resources](#-emergency-resources)
@@ -58,7 +59,7 @@ Policies evolve frequently — always verify with your local Chinese embassy, ai
 
 ## 📚 Complete Guides
 
-- [China Survival Kit](https://chinasurvivalkit.com) ⭐ - All-in-one guide with interactive tools: essential apps setup, payment guides, emergency cards, and city checklists.
+- [China Survival Kit](https://chinasurvivalkit.com) ⭐ - All-in-one guide with interactive tools: essential apps setup, payment guides, emergency/taxi/allergy cards, currency & size converters, and city checklists.
 - [The China Travel Guide](https://www.travelchinaguide.com/) - Long-running comprehensive China travel and itinerary encyclopedia.
 - [China Highlights](https://www.chinahighlights.com/) - Detailed destination, train, and cultural planning guides.
 - [WikiTravel China](https://wikitravel.org/en/China) - Community-maintained travel guide.
@@ -136,7 +137,6 @@ Foreign visitors no longer need a Chinese bank account: link your Visa, Masterca
 - [Shanghai Metro](https://service.shmetro.com/en/) - Official Shanghai metro English route and fare guide.
 - [Guangzhou Metro](https://www.gzmtr.com/) - Official Guangzhou metro site.
 - [Shenzhen Metro](https://www.szmc.net/) - Official Shenzhen metro site.
-- [MetroMan China](https://www.metroman.cn/en) - English subway route planner across 40+ Chinese cities.
 
 ### Air Travel
 - [CAAC (Civil Aviation Administration)](http://www.caac.gov.cn/en/) - Official aviation authority info.
@@ -292,8 +292,8 @@ Many top landmarks (Forbidden City, National Museum, Terracotta Army, Sanxingdui
 - [FutureLearn — Chinese Culture](https://www.futurelearn.com/subjects/history-courses/chinese-culture) - History and culture courses.
 
 ### Cultural Resources
-- [China Culture](http://www.chinaculture.org/) - Cultural heritage and arts portal.
-- [Asia Society — China](https://asiasociety.org/china) - Lectures, essays, and cultural programs.
+- [China Culture](http://en.chinaculture.org/) - Cultural heritage and arts portal.
+- [Asia Society — Center on U.S.–China Relations](https://asiasociety.org/center-us-china-relations) - Talks, essays, and programs on China and U.S.–China relations.
 
 ---
 
@@ -323,11 +323,9 @@ Many top landmarks (Forbidden City, National Museum, Terracotta Army, Sanxingdui
 ## 🔧 Tools & Utilities
 
 ### Practical Tools
-- [China Survival Kit](https://chinasurvivalkit.com) - Interactive tools: currency converter, shoe/clothing size converter, taxi cards, and allergy cards.
 - [XE Currency Converter (USD to CNY)](https://www.xe.com/currencyconverter/convert/?Amount=1&From=USD&To=CNY) - Live CNY exchange rates.
 - [Time Zone Converter — China](https://www.timeanddate.com/worldclock/china) - China Standard Time (UTC+8 nationwide, no DST).
 - [China Public Holidays Calendar](https://www.travelchinaguide.com/essential/holidays/) - Check Golden Week (Oct 1–7) and Spring Festival dates before booking trains or hotels.
-- [AQICN China Map](https://aqicn.org/map/china/) - Real-time air quality index.
 
 ### Language & Utility Tools
 - [Pinyin Converter](https://www.chineseconverter.com/en/convert/chinese-to-pinyin) - Convert Chinese characters to Pinyin.
