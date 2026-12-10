@@ -51,6 +51,7 @@ Policies change — always verify with an embassy or [China National Immigration
 - [China Highlights](https://www.chinahighlights.com/) - Tour planning and travel tips
 - [WikiTravel China](https://wikitravel.org/en/China) - Community-driven travel guide
 - [Lonely Planet China](https://www.lonelyplanet.com/china) - Professional travel guide
+- [China Abroad Guide](https://chinaabroadguide.com) - Practical step-by-step guides for foreign visitors covering Alipay/WeChat Pay setup, eSIMs, 240-hour visa-free transit, and China high-speed rail booking.
 
 ## 📱 Essential Apps
 
