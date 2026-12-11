@@ -1,6 +1,6 @@
 # Awesome China Travel 🇨🇳 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Stars](https://img.shields.io/github/stars/sasharun/awesome-china-travel?style=social)](https://github.com/sasharun/awesome-china-travel) ![Last update](https://img.shields.io/badge/last%20update-2026--11-blue.svg) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg) ![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)
+[![Stars](https://img.shields.io/github/stars/sasharun/awesome-china-travel?style=social)](https://github.com/sasharun/awesome-china-travel) ![Last update](https://img.shields.io/badge/last%20update-2026--12-blue.svg) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg) ![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)
 
 > A curated, link-verified list of essential resources, apps, official policies, and practical tools for traveling and living in China as a foreigner.
 
@@ -10,17 +10,28 @@
 
 Policies evolve frequently — always verify with your local Chinese embassy, airline, or the [China National Immigration Administration (NIA)](https://en.nia.gov.cn/) before flying.
 
-- **30-Day Unilateral Visa-Free Entry (50 Countries)** — Ordinary passport holders from 50 countries (most of Europe including the UK, France, Germany, Italy, Spain, Switzerland, Sweden, Russia; plus Australia, New Zealand, Japan, South Korea, Canada, Brazil, Argentina, Chile, Peru, Uruguay, Saudi Arabia, etc.) can enter for up to 30 days for tourism, business, family visits, or transit. **Update (Dec 1, 2026):** China extended the policy for 49 of these countries (including Russia) through **December 31, 2028** — see the official notice below.
+### ⚡ Which entry route fits me? (30-second check)
+
+| Your situation | Route | Max stay | Must-have |
+|---|---|---|---|
+| Ordinary passport from one of the **50** unilateral visa-free countries (list below) | 30-day visa-free entry | 30 days, counted from midnight after your entry day | Purpose is tourism, business, family visit, exchange or transit |
+| Passport from one of the **57** transit-eligible countries (incl. US, Mexico, Indonesia, Vietnam), flying *Country A → China → a third country/region* | 240-hour visa-free transit | 240 hours | Confirmed onward ticket to a **third** country/region; enter via one of 65 open ports; stay inside the designated areas |
+| Only visiting Hainan, passport from one of 61 countries | Hainan 30-day visa-free | 30 days | Stay within Hainan Province |
+| None of the above | Apply for a visa | — | Start at your local Chinese embassy/consulate |
+
+> **240-hour transit fine print:** "third country" is judged on the flights in and out of China — Tokyo → Shanghai → London works for a British traveler, Tokyo → Shanghai → Tokyo doesn't. Passport needs 3+ months' validity, the 240 hours count from 00:00 the day after arrival, and there's no age limit ([Shanghai Gov FAQ](https://english.shanghai.gov.cn/en-FAQ/20250924/953689bd78d3439fa79876786cb0b80c.html)).
+
+- **30-Day Unilateral Visa-Free Entry (50 Countries)** — Ordinary passport holders from 50 countries (most of Europe including the UK, France, Germany, Italy, Spain, Switzerland, Sweden, Russia; plus Australia, New Zealand, Japan, South Korea, Canada, Brazil, Argentina, Chile, Peru, Uruguay, Saudi Arabia, etc.) can enter for up to 30 days for tourism, business, family visits, or transit. **Update (Dec 2026):** China extended the policy for 49 of these countries (including Russia, the UK, Canada and Sweden) through **December 31, 2028, 24:00** — see the official notice below. **Brunei** is on the 50-country list but not in that extension notice; Bruneian travelers should confirm their end date with the embassy.
   - [Shanghai Gov — 50-Country 30-Day Visa-Free List](https://english.shanghai.gov.cn/en-Individuals-ImmigrationandVisas-Visa-freepolicies/20260709/469e8c5656534926a04b31a1084351f0.html)
   - [NIA — Visa-Free Policy for 49 Countries Extended to Dec 31, 2028 (Chinese)](https://www.nia.gov.cn/n794014/n1050181/n1050484/c1829757/content.html)
   - [Chinese Embassy Visa-Free FAQ (2026)](https://be.china-embassy.gov.cn/eng/lsfw/202605/t20260522_11915713.htm)
 - **240-Hour (10-Day) Visa-Free Transit (57 Countries, 65 Ports)** — Expanded in August 2026 to cover **57 countries** (including the US, UK, Canada, Mexico, Indonesia, Vietnam, and Kyrgyzstan) across **65 open entry ports** with cross-province travel permitted within designated areas, provided you hold a confirmed onward ticket to a third country/region. Hainan also operates a separate 30-day visa-free policy for **61 countries**.
   - [NIA Official 240-Hour Visa-Free Transit Policy](https://en.nia.gov.cn/n147418/n147463/c183412/content.html)
-  - [NIA Aug 2026 Expansion Announcement (57 Transit / 61 Hainan)](https://en.nia.gov.cn/n147413/c217834/content.html)
+  - [NIA Aug 20, 2026 Expansion Announcement (Kyrgyzstan & Vietnam added → 57 Transit / 61 Hainan)](https://en.nia.gov.cn/n147413/c217834/content.html)
   - [Shanghai Gov — 240-Hour Visa-Free Transit Guide](https://english.shanghai.gov.cn/en-VisaFreeTransit/index.html)
 - [China Tours Local — Entry Checker](https://chinatourslocal.com/entry/) — Free interactive checker walking through China's four visa-free routes rule by rule, citing official NIA/MFA sources.
 - [IATA Travel Centre](https://www.iatatravelcentre.com/) — Passport and visa requirements checker backed by airline Timatic rules.
-- **Departure Tax Refund & 2026 "Instant Refund" (即买即退)** — Spend **¥200+** same-day at a designated tax-refund store (lowered from ¥500) to claim up to ~9% net VAT back (11% refund minus ~2% handling fee). Since 2026, nationwide instant refund supports cross-region port verification within 28 days of purchase. See the [State Taxation Administration Official Policy Notice](https://www.chinatax.gov.cn/eng/c101269/c5250095/content.html).
+- **Departure Tax Refund & "Instant Refund" (即买即退)** — Spend **¥200+** in one day at one designated tax-refund store (threshold lowered from ¥500 on Apr 27, 2025). The refund rate is **11%** for most goods (13% VAT) or **8%** for 9%-VAT goods, minus the refund agent's fee (2% in Shanghai), so expect roughly **9% back** on most shopping. Leave China within 90 days of purchase (and within 183 days of entry); refunds up to ¥20,000 can be paid in cash. With **instant refund** you get the money in-store against a credit-card pre-authorization, then clear customs at **any** participating port within **28 days** (cross-region since the May 2026 "2.0" upgrade). Since Jul 1, 2026, claims under ¥10,000 are only spot-checked by customs. Sources: [STA 2026 policy notice](https://www.chinatax.gov.cn/eng/c101269/c5250095/content.html) · [Shanghai tax bureau rules (rate & fee)](https://shanghai.chinatax.gov.cn/xwdt/ztzl/zcgll/ljts/zchb/201911/t449153.html) · [Shanghai Gov guide](https://english.shanghai.gov.cn/en-Individuals-ShoppingandTaxRefund-Departuretaxrefund/20260813/469b30ac4ff348b8ac3a1259f0e12d23.html)
 
 **Pre-flight arrival checklist:** Buy travel eSIM or enable roaming → install & link foreign card to **Alipay + WeChat** before departure → download **Amap/Apple Maps** & offline translation → keep hotel booking + onward ticket PDFs offline (hotels normally handle police registration automatically).
 
@@ -53,6 +64,7 @@ Policies evolve frequently — always verify with your local Chinese embassy, ai
 - [📺 YouTube Channels](#-youtube-channels)
 - [💬 Communities](#-communities)
 - [🔧 Tools & Utilities](#-tools--utilities)
+- [❓ FAQ](#-faq)
 - [🤝 Contributing](#-contributing)
 
 ---
@@ -76,7 +88,7 @@ Policies evolve frequently — always verify with your local Chinese embassy, ai
 ### Payment
 - **Alipay** - Supports international Visa, Mastercard, JCB, Discover, and Diners Club cards (setup before flying).
 - **WeChat Pay** - Integrated in WeChat, accepts foreign cards for merchant QR payments across China.
-- **UnionPay International** - [Official Site](https://www.unionpayintl.com/en/) - International UnionPay cards avoid the 3% surcharge on payments over ¥200 in mainland apps.
+- **UnionPay International** - [Official Site](https://www.unionpayintl.com/en/) - UnionPay cards issued abroad link to Alipay and WeChat Pay; UnionPay announced fee-free payments as a *launch promotion* with no published end date, so check the fee line on the payment page before relying on it.
 - **Apple Pay** - Works at select transit gates (e.g., Beijing/Shanghai transit cards in Apple Wallet) and international chains, though QR payments dominate.
 
 ### Transportation
@@ -114,7 +126,10 @@ Policies evolve frequently — always verify with your local Chinese embassy, ai
 
 ## 💰 Payment Setup
 
-Foreign visitors no longer need a Chinese bank account: link your Visa, Mastercard, or Amex to **Alipay** and **WeChat Pay** before departure and complete passport verification in-app. Single payments of **¥200 or less** waive the 3% international card platform fee; payments above ¥200 incur a 3% fee (your card issuer's FX fee may apply separately). Keep a small amount of RMB cash (~¥300–500) as backup.
+Foreign visitors no longer need a Chinese bank account: link your Visa, Mastercard, or Amex to **Alipay** and **WeChat Pay** before departure and complete passport verification in-app. Single payments of **¥200 or less** are generally free; above ¥200 a **3% fee on the whole amount** may apply (a ¥300 meal costs ¥309), and your card issuer's FX fee comes on top. Tip: for big bills (hotels, train tickets) tapping your physical card where accepted avoids the app fee. Keep a small amount of RMB cash (~¥300–500) as backup.
+
+- [Shanghai Gov — Pay with Overseas Bank Cards](https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html) - Official 2026 page: fee rule, per-transaction and annual limits, ATM withdrawals.
+- [WeChat Help — Using International Cards with Weixin Pay](https://help.wechat.com/cgi-bin/micromsg-bin/oshelpcenter?Channel=helpcenter&id=2307252mur7f2307257zfyfe&lang=en&opcode=2&plat=ios) - Official FAQ on fees, refunds of fees and supported cards.
 
 - [Alipay International Guide](https://intl.alipay.com/) - Official Alipay international services portal.
 - [WeChat Pay for Foreigners](https://pay.weixin.qq.com/index.php/public/wechatpay_en) - Official WeChat Pay foreign-card guide.
@@ -334,6 +349,25 @@ Many top landmarks (Forbidden City, National Museum, Terracotta Army, Sanxingdui
 
 ---
 
+## ❓ FAQ
+
+**Do I need a visa for a 1-week trip?**
+Not if your passport is on the 50-country list (30 days) or you're transiting to a third country on a 57-country passport (240 hours). Use the [30-second check](#-which-entry-route-fits-me-30-second-check) above, then confirm on the [NIA site](https://en.nia.gov.cn/).
+
+**Can I pay with my foreign card everywhere?**
+Almost: link it to Alipay and WeChat Pay before you fly. Payments over ¥200 may carry a 3% app fee, so carry some cash and a physical card for big bills.
+
+**Will Google Maps / WhatsApp / Gmail work?**
+On a travel eSIM or home-carrier roaming, usually yes (data routes outside the mainland). On hotel Wi-Fi or a local SIM they are blocked; use Apple Maps or Amap and test a VPN before landing.
+
+**How do I book trains as a foreigner?**
+Use the official [12306 English site/app](https://www.12306.cn/en/index.html) with your passport, or Trip.com for an easier UI with a small fee.
+
+**How much VAT can I get back on shopping?**
+Roughly 9% on most goods at stores showing the tax-refund sign, if you spend ¥200+ in one store in one day. See the tax refund note above.
+
+---
+
 ## 🤝 Contributing
 
 Contributions are welcome! We keep a conservative curation bar focused on official sources, genuinely useful free tools, and non-promotional guides. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a Pull Request.
@@ -351,3 +385,5 @@ Contributions are welcome! We keep a conservative curation bar focused on offici
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 
 To the extent possible under law, the author has waived all copyright and related or neighboring rights to this work.
+
+<sub>Maintained by [@sasharun](https://github.com/sasharun). Sourcing from Chinese factories and want a website that overseas buyers can find? See [Modalcube](https://modalcube.com/?utm_source=github&utm_medium=readme&utm_campaign=awesome-china-travel) · Related: [awesome-china-supplier-verification](https://github.com/sasharun/awesome-china-supplier-verification).</sub>
