@@ -246,6 +246,8 @@ Needed if you rely on hotel/cafe WiFi or a local mainland SIM card.
 
 ## 🎫 Tourist Attractions
 
+- [Planning a wheelchair visit to Mangshan’s Wuzhifeng](https://egourd.com/destination-guides/hunan/chenzhou/mangshan-forest-park-accessible-guide/) - Identifies the east entrance and explains which lift connections and return arrangements to confirm before visiting.
+
 ### Booking & Passport Reservation Guides
 Many top landmarks (Forbidden City, National Museum, Terracotta Army, Sanxingdui) require real-name passport reservations 3–7 days ahead.
 
