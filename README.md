@@ -152,6 +152,7 @@ Foreign visitors no longer need a Chinese bank account: link your Visa, Masterca
 - [Shanghai Metro](https://service.shmetro.com/en/) - Official Shanghai metro English route and fare guide.
 - [Guangzhou Metro](https://www.gzmtr.com/) - Official Guangzhou metro site.
 - [Shenzhen Metro](https://www.szmc.net/) - Official Shenzhen metro site.
+- [Beijing vehicle entry permit checklist](https://waidiche.cn/guides/beijing-entry-permit/) - Chinese-language planner for passenger cars registered elsewhere in mainland China, with permit dates, required documents and official sources.
 
 ### Air Travel
 - [CAAC (Civil Aviation Administration)](http://www.caac.gov.cn/en/) - Official aviation authority info.
