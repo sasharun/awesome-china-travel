@@ -187,6 +187,7 @@ Foreign visitors no longer need a Chinese bank account: link your Visa, Masterca
 - [HappyCow — Vegetarian China](https://www.happycow.net/asia/china/) - Vegetarian and vegan restaurant finder across Chinese cities.
 - [Celiac Travel — Chinese Gluten-Free Card](https://www.celiactravel.com/cards/chinese/) - Printable gluten-free dining explanation card in Chinese.
 - [Halal Trip — China](https://www.halaltrip.com/other/china/) - Halal dining and mosque directory for China.
+- [SafeBite China — Chinese Peanut Allergy Card](https://safebite.toolyard.cc/allergens/peanuts) - Free Simplified Chinese peanut allergy card that travelers can save to their phones and show to restaurant staff.
 
 ---
 
