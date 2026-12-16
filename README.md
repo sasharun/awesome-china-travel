@@ -146,6 +146,7 @@ Foreign visitors no longer need a Chinese bank account: link your Visa, Masterca
 - [The Man in Seat 61 — China](https://www.seat61.com/China.htm) - Deeply practical rail guide covering train classes, sleeper berths, and stations.
 - [China Train Guide (China Highlights)](https://www.chinahighlights.com/china-trains/) - Visual explanation of G/D/C/Z/T/K train types and baggage rules.
 - [Paper Train Tickets & Passport Gates](https://chinatraveldecisions.com/china-train-paper-ticket-foreign-passport/) - Clear guide to when foreign passports scan directly at automated e-ticket gates vs. when manual lane verification or printed receipts are needed.
+- [China rail station transfer planner](https://chinatravelplanningguide.com/resources/practical-guides/china-rail-station-transfer-with-two-separate-station-names.html) - Estimate the margin before the next boarding cutoff when two train tickets name different stations in the same city.
 
 ### City Transport
 - [Beijing Subway](https://www.bjsubway.com/en/) - Official Beijing metro English portal and maps.
