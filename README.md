@@ -76,6 +76,7 @@ Policies evolve frequently — always verify with your local Chinese embassy, ai
 - [China Highlights](https://www.chinahighlights.com/) - Detailed destination, train, and cultural planning guides.
 - [WikiTravel China](https://wikitravel.org/en/China) - Community-maintained travel guide.
 - [Lonely Planet China](https://www.lonelyplanet.com/china) - Classic editorial travel guide.
+- [China by the Numbers](https://sinowala.com/guides/china-by-the-numbers-20261029) - 70 official China figures, each with its issuing authority and notice number, plus a copy-ready citation for quoting them.
 
 ---
 
