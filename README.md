@@ -225,6 +225,7 @@ Needed if you rely on hotel/cafe WiFi or a local mainland SIM card.
 ### Internet Resources
 - [GreatFire Analyzer](https://en.greatfire.org/analyzer) - Check real-time website accessibility from mainland China.
 - [China Mobile](https://www.chinamobileltd.com/) - Largest mainland carrier (airport tourist SIM counters available for longer stays requiring a `+86` SMS number).
+- [WhoaWant China Travel Internet Guide](https://whoawant.com/en/china-travel/internet/) — Dated checklist for data, payments and apps before landing in China, with an eSIM price-per-GB comparison (last checked dates shown per row).
 
 ---
 
