@@ -341,6 +341,7 @@ Many top landmarks (Forbidden City, National Museum, Terracotta Army, Sanxingdui
 - [XE Currency Converter (USD to CNY)](https://www.xe.com/currencyconverter/convert/?Amount=1&From=USD&To=CNY) - Live CNY exchange rates.
 - [Time Zone Converter — China](https://www.timeanddate.com/worldclock/china) - China Standard Time (UTC+8 nationwide, no DST).
 - [China Public Holidays Calendar](https://www.travelchinaguide.com/essential/holidays/) - Check Golden Week (Oct 1–7) and Spring Festival dates before booking trains or hotels.
+- [Chinese Zodiac & Lunar New Year Calculator](https://chinamaxxingguide.com/tools/zodiac/) - Animal, branch, stem and element for any birth year 1930-2031, and the Lunar New Year date that decides it (the boundary most zodiac charts get wrong).
 
 ### Language & Utility Tools
 - [Pinyin Converter](https://www.chineseconverter.com/en/convert/chinese-to-pinyin) - Convert Chinese characters to Pinyin.
