@@ -76,6 +76,7 @@ Policies evolve frequently — always verify with your local Chinese embassy, ai
 - [China Highlights](https://www.chinahighlights.com/) - Detailed destination, train, and cultural planning guides.
 - [WikiTravel China](https://wikitravel.org/en/China) - Community-maintained travel guide.
 - [Lonely Planet China](https://www.lonelyplanet.com/china) - Classic editorial travel guide.
+- [China Travel Rules Tracker](https://unhurriedchina.com/guides/china-travel-rules-tracker/) - Dated log of visa, payment, rail and attraction-booking rule changes with official sources and effective dates.
 
 ---
 
