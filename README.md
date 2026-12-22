@@ -152,6 +152,7 @@ Foreign visitors no longer need a Chinese bank account: link your Visa, Masterca
 - [Shanghai Metro](https://service.shmetro.com/en/) - Official Shanghai metro English route and fare guide.
 - [Guangzhou Metro](https://www.gzmtr.com/) - Official Guangzhou metro site.
 - [Shenzhen Metro](https://www.szmc.net/) - Official Shenzhen metro site.
+- [Shenzhen–Hong Kong Border Wait Times](https://www.shenzhendecoded.com/en/live/shenzhen-hong-kong-border-wait-times) - Compare visitor departure waits at Hong Kong checkpoints before choosing a crossing into Shenzhen.
 
 ### Air Travel
 - [CAAC (Civil Aviation Administration)](http://www.caac.gov.cn/en/) - Official aviation authority info.
