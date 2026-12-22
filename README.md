@@ -121,6 +121,7 @@ Policies evolve frequently — always verify with your local Chinese embassy, ai
 - **Microsoft Translator** - [iOS](https://apps.apple.com/app/microsoft-translator/id1018949559) - Works in mainland China without VPN; great for conversation and menu camera translation.
 - **Baidu Translate (百度翻译)** - [iOS](https://apps.apple.com/app/id605670941) - Fast domestic translator with strong Chinese idiom and menu recognition.
 - **Google Translate** - [iOS](https://apps.apple.com/app/google-translate/id414706506) | [Android](https://play.google.com/store/apps/details?id=com.google.android.apps.translate) - Download the offline Chinese language pack **before** arriving (online mode requires VPN/roaming).
+- **[PTALK Yibobo 4G AI Pocket Translator](https://en.ptalkai.com/products/yibobo-4g-ai-translator)** - Dedicated portable 4G AI voice translator supporting real-time spoken multilingual conversation while traveling without relying on a phone screen.
 
 ---
 
