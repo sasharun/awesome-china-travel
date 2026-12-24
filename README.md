@@ -278,6 +278,9 @@ Many top landmarks (Forbidden City, National Museum, Terracotta Army, Sanxingdui
 - [Parkway Health](https://www.parkwayhealth.cn/en) - Expat-friendly international clinics in major cities.
 - [International SOS China](https://www.internationalsos.com/locations/asia-pacific/china) - Emergency medical evacuation and clinic network.
 
+### Hospital Visit Planning
+- [China Care Catalog](https://chinacarecatalog.com/) - Free English-language directory covering Beijing hospital campuses and international departments, with source-linked passport registration guides.
+
 ### Health & Air Quality Resources
 - [AQICN China Air Quality Map](https://aqicn.org/map/china/) - Real-time PM2.5 / AQI monitoring across Chinese cities.
 - [Smart Air Filters](https://smartairfilters.com/) - Data-backed air purifier and mask guides for long-term residents.
