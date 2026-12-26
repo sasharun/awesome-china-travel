@@ -225,6 +225,7 @@ Needed if you rely on hotel/cafe WiFi or a local mainland SIM card.
 ### Internet Resources
 - [GreatFire Analyzer](https://en.greatfire.org/analyzer) - Check real-time website accessibility from mainland China.
 - [China Mobile](https://www.chinamobileltd.com/) - Largest mainland carrier (airport tourist SIM counters available for longer stays requiring a `+86` SMS number).
+- [SimInChina](https://siminchina.com/) - Free independent reference comparing 8 China travel eSIMs plus airport +86 SIM controls, Singapore (MCC 525) vs. Hong Kong (MCC 454) exit-IP routing, a [15-carrier roaming breakeven calculator](https://siminchina.com/tools/esim-vs-roaming) (US/UK/AU/SG/MY), 35 smartphone compatibility profiles, and a [20-app +86 workaround matrix](https://siminchina.com/esim/with-phone-number) (no signup, no ads).
 
 ---
 
