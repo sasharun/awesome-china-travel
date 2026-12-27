@@ -186,7 +186,7 @@ Foreign visitors no longer need a Chinese bank account: link your Visa, Masterca
 ### Dietary Restrictions
 - [HappyCow — Vegetarian China](https://www.happycow.net/asia/china/) - Vegetarian and vegan restaurant finder across Chinese cities.
 - [Celiac Travel — Chinese Gluten-Free Card](https://www.celiactravel.com/cards/chinese/) - Printable gluten-free dining explanation card in Chinese.
-- [Halal Trip — China](https://www.halaltrip.com/other/china/) - Halal dining and mosque directory for China.
+- [HalalTrip — China](https://www.halaltrip.com/trip-planning/nearby/restaurants/in/china) - Halal restaurant listings by city with nearby prayer locations.
 
 ---
 
