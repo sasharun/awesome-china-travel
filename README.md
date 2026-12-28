@@ -76,6 +76,7 @@ Policies evolve frequently — always verify with your local Chinese embassy, ai
 - [China Highlights](https://www.chinahighlights.com/) - Detailed destination, train, and cultural planning guides.
 - [WikiTravel China](https://wikitravel.org/en/China) - Community-maintained travel guide.
 - [Lonely Planet China](https://www.lonelyplanet.com/china) - Classic editorial travel guide.
+- [Guangdong Local Travel](https://travel.guangdonglocal.com/) - Independent English-language guides to Guangzhou and Guangdong: Cantonese food and dim sum, wholesale markets, herbal tea and TCM culture, visa-free entry, payments and day trips.
 
 ---
 
