@@ -134,6 +134,7 @@ Foreign visitors no longer need a Chinese bank account: link your Visa, Masterca
 - [Alipay International Guide](https://intl.alipay.com/) - Official Alipay international services portal.
 - [WeChat Pay for Foreigners](https://pay.weixin.qq.com/index.php/public/wechatpay_en) - Official WeChat Pay foreign-card guide.
 - [China Footnotes: Paying in China](https://chinafootnotes.com/before-you-go/payments) - Thorough, date-checked breakdown of Alipay & WeChat Pay foreign-card fees, spending limits, and practical fallback tips.
+- [Foreign-card fee calculator](https://www.chinatraveltoolkit.com/how-to-pay-in-china-as-a-foreigner/#foreign-card-fee-calculator) - Estimate the platform fee and total in CNY for a single Alipay or WeChat Pay purchase with a linked overseas card.
 - [TravelChinaGuide Essential Tips](https://www.travelchinaguide.com/essential/) - Practical overview of money, ATMs, SIMs, and everyday logistics.
 
 ---
